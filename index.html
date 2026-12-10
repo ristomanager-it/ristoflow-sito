@@ -86,8 +86,9 @@
 /* Testata: sul computer titolo a sinistra e foto intera a destra; sul telefono foto con titolo sopra */
 .tl-testata{position:relative;background:#023C59;overflow:hidden}
 .tl-testata img{display:block;width:100%;object-fit:cover;object-position:center 25%}
-.tl-testo h1{color:#fff;margin:0;font-size:clamp(1.7rem,3.8vw,3.1rem);line-height:1.12;text-shadow:0 2px 16px rgba(0,0,0,.35)}
-.tl-testo h1 span{color:#F1B302}
+.tl-testo h1{color:#fff;margin:0;font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.12;text-shadow:0 2px 16px rgba(0,0,0,.35)}
+.tl-testo h1 span{color:#F1B302}.tl-testo h1 span.tl-h1-n{color:inherit}
+.tl-occhiello{margin:0 0 10px;color:rgba(255,255,255,.85);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.4)}
 .tl-payoff{margin:12px 0 0;color:rgba(255,255,255,.92);font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:600;letter-spacing:.01em}
 .tl-payoff::before{content:"";display:inline-block;width:28px;height:3px;background:#E66101;vertical-align:middle;margin-right:10px;border-radius:2px}
 @media (min-width:861px){
@@ -160,7 +161,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
         <li><a href="come-iniziare.html">Come iniziare</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="mailto:info@ristoflow-ai.com" class="btn btn-outline">Contattaci</a>
+        <a href="https://wa.me/393349487644?text=Ciao!%20Vorrei%20informazioni%20su%20Ristoflow" target="_blank" rel="noopener" class="btn btn-outline rf-contatto" data-el="whatsapp_nav">💬 Scrivici</a>
         <!-- prova gratis sospesa fino alla presentazione del 18 gennaio (11/11/2026) -->
       </div>
       <button class="nav-toggle" aria-label="Menu">
@@ -175,7 +176,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
 </nav>
 
 <!-- HERO -->
-<div class="tl-testata"><div class="tl-foto-t"><img src="img/hero-cucina-verticale.jpg" alt="In cucina alla Trattoria dell’Aquila: si stacca la comanda"></div><div class="tl-testo"><div><h1>Il gestionale che <span>capisce davvero</span> la ristorazione</h1><p class="tl-payoff">Nato in cucina. Non in laboratorio.</p></div></div></div>
+<div class="tl-testata"><div class="tl-foto-t"><img src="img/hero-cucina-verticale.jpg" alt="In cucina alla Trattoria dell’Aquila: si stacca la comanda"></div><div class="tl-testo"><div><p class="tl-occhiello">Il gestionale per la ristorazione</p><h1><span data-cap="valore">13.990 €</span> di cenoni di Capodanno in <span class="tl-h1-n" data-cap="giorni">16</span> giorni, con <span class="tl-h1-n" data-cap="spesa">271 €</span> di pubblicità</h1><p class="tl-payoff">Nato in cucina. Non in laboratorio.</p></div></div></div>
 <section class="hero">
   <div class="container">
     <div class="hero-inner">
@@ -183,13 +184,14 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
         <p><b>Ogni sera sai quanto hai guadagnato davvero:</b> piatto per piatto, turno per turno, campagna per campagna. Cassa e comande, cucina, magazzino, personale e marketing in un posto solo, che usi come WhatsApp.</p>
         <div class="hero-actions">
           <!-- prova gratis 14 giorni sospesa (11/11/2026) -->
-          <a href="#perche" class="btn btn-accent btn-lg">Scopri perché</a>
+          <a href="#che-locale" class="btn btn-accent btn-lg">Scegli il pacchetto per il tuo locale</a>
+          <a href="#presentazione" class="btn btn-outline btn-lg">Vieni a vederlo il 18 gennaio</a>
         </div>
         <p class="hero-tagline" style="margin-top:24px;font-size:1.25rem;font-weight:700;line-height:1.4;color:var(--text);max-width:640px;">Ristoflow.AI è il collega invisibile che sa fare tutto quello che gli altri non sanno.</p>
         <div class="hero-stats">
           <div class="hero-stat">
-            <strong data-cap="valore">13.990 €</strong>
-            <span>di Capodanno confermati in <span data-cap="giorni">16</span> giorni, dalle campagne di Tony</span>
+            <strong data-cap="ospiti">101</strong>
+            <span>ospiti a Capodanno, con <i data-cap="acconti" style="font-style:normal">3.143 €</i> di acconti già incassati online</span>
           </div>
           <div class="hero-stat">
             <strong>690</strong>
@@ -267,6 +269,23 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
   </div>
 </div>
 
+<section class="section" id="che-locale">
+  <div class="container">
+    <div class="section-header" style="text-align:center;">
+      <h2>Che locale hai?</h2>
+      <p>Cassa, cucina, personale e marketing: ogni locale trova solo quello che gli serve. Scegli il tuo.</p>
+    </div>
+    <div class="tl-scelta">
+      <a class="tl-btn" href="#bar"><img src="img/tipo-bar.jpg" alt="Bar" loading="lazy"><span>☕ Bar</span></a>
+      <a class="tl-btn" href="#ristorante"><img src="img/tipo-ristorante.jpg" alt="Ristorante, trattoria, pizzeria" loading="lazy"><span>🍽️ Ristorante</span></a>
+      <a class="tl-btn" href="#catering"><img src="img/tipo-catering.jpg" alt="Catering ed eventi" loading="lazy"><span>🥂 Catering ed eventi</span></a>
+      <a class="tl-btn" href="#solo-hotel"><img src="img/tipo-solo-hotel.jpg" alt="Hotel" loading="lazy"><span>🛏️ Hotel</span></a>
+      <a class="tl-btn" href="#hotel"><img src="img/tipo-hotel.jpg" alt="Hotel con ristorante" loading="lazy"><span>🏨 Hotel con ristorante</span></a>
+      <a class="tl-btn" href="#tasting"><img src="img/tipo-tasting.jpg" alt="Tasting, sagre e pro loco" loading="lazy"><span>🎫 Tasting</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- PERCHE — IL GAP DI COMPETENZE -->
 
 <section class="section story-section">
@@ -295,14 +314,6 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
         <div class="story-stat-card accent">
           <strong>20+</strong>
           <span>Moduli costruiti sul campo</span>
-        </div>
-        <div class="story-stat-card">
-          <strong>100+</strong>
-          <span>Best practice in Tony AI</span>
-        </div>
-        <div class="story-stat-card accent">
-          <strong>0</strong>
-          <span>Ingegneri necessari per usarlo</span>
         </div>
         <div class="story-stat-card full">
           <strong style="font-size:1.4rem;">Campo Antico Ricevimenti</strong>
@@ -383,22 +394,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
 </section>
 
 <!-- ══ CHE LOCALE HAI? ══ -->
-<section class="section" id="che-locale">
-  <div class="container">
-    <div class="section-header" style="text-align:center;">
-      <h2>Che locale hai?</h2>
-      <p>Cassa, cucina, personale e marketing: ogni locale trova solo quello che gli serve. Scegli il tuo.</p>
-    </div>
-    <div class="tl-scelta">
-      <a class="tl-btn" href="#bar"><img src="img/tipo-bar.jpg" alt="Bar" loading="lazy"><span>☕ Bar</span></a>
-      <a class="tl-btn" href="#ristorante"><img src="img/tipo-ristorante.jpg" alt="Ristorante, trattoria, pizzeria" loading="lazy"><span>🍽️ Ristorante</span></a>
-      <a class="tl-btn" href="#catering"><img src="img/tipo-catering.jpg" alt="Catering ed eventi" loading="lazy"><span>🥂 Catering ed eventi</span></a>
-      <a class="tl-btn" href="#solo-hotel"><img src="img/tipo-solo-hotel.jpg" alt="Hotel" loading="lazy"><span>🛏️ Hotel</span></a>
-      <a class="tl-btn" href="#hotel"><img src="img/tipo-hotel.jpg" alt="Hotel con ristorante" loading="lazy"><span>🏨 Hotel con ristorante</span></a>
-      <a class="tl-btn" href="#tasting"><img src="img/tipo-tasting.jpg" alt="Tasting, sagre e pro loco" loading="lazy"><span>🎫 Tasting</span></a>
-    </div>
-  </div>
-</section>
+
 <section class="section problem-section" id="perche">
   <div class="container">
     <div class="section-header" style="color:white;">
@@ -853,7 +849,7 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
 </section>
 
 <!-- CTA FINALE -->
-<section class="cta-section">
+<section class="cta-section" id="presentazione">
   <div class="container">
     <h2>Lunedì 18 gennaio, a Campo Antico.</h2>
     <p>Ti faccio vedere dal vivo come gestisco i miei locali con Ristoflow: conti, personale e marketing, sui numeri veri. Dalle 18:00, siete miei ospiti.</p>
